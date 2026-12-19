@@ -82,9 +82,14 @@
             color: #ffffff;
         }
 
+        .hero-column {
+            text-align: center;
+            font-size: 0;
+        }
+
         .hero-column .hero-two-column {
             width: 100%;
-            max-width: 296px;
+            max-width: 300px;
             display: inline-block;
             vertical-align: middle;
             font-size: 0;
@@ -98,8 +103,19 @@
          .hero-padding {
             padding: 0 0 10px 20px;
          }
-      
 
+        .cart-container {
+            font-size: 0;
+            text-align: center;
+        }
+      
+        .cart-container .cart-column {
+            width: 100%;
+            max-width: 300px;
+            display: inline-block;
+            vertical-align: middle;
+            font-size: 16px;
+        }
 
           @media only screen and (max-width: 600px) {
         .nav-container .nav-item{
@@ -190,7 +206,7 @@
         <tr>
          <td align="center" class="hero-column">
 
-                <table class="hero-two-column">
+                <table class="hero-two-column" role="presentation" width="100%">
                             <tr>
                                 <td>
                                     <table class="hero-padding"
@@ -278,6 +294,71 @@
             <table width="100%" role="presentation">
                 <tr>
                     <td class="cart-container">
+
+                        <table class="cart-column">
+
+                                <tr>
+                                    <td>
+                                        <table class="cart-padding">
+                                            <tr>
+                                                <td align="center" style="padding: 16px 38px;">
+
+                                                    <table class="cart-content">
+                                                        <tr>
+                                                            <td align="center">
+                                                            <p style="margin: 0; font-size: 20px;">
+                                                                Your Cart</p>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                        
+                        </table>
+
+                    <table class="cart-column">
+                       
+                        <tr>
+                            <td>
+                                <table class="cart-padding">
+                                    <tr>
+                                        <td>
+                    
+                                            <table class="cart-content">
+                                                <tr>
+                                                    <td style="padding-left: 100px;">
+                                                        <p style="font-size: 20px;">
+                                                            <span style="display: inline-block;">
+                                                            3 Items</span>
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793592286/amp-cart_djfd3u.png" alt="Cart Icon"
+                                                        style="width: 27px; height: auto;"
+                                                        >
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+    
+                    </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <table width="100%" role="presentation">
+
+                <tr>
+                    <td>
                         
                     </td>
                 </tr>
