@@ -17,6 +17,7 @@
         body {
             margin: 0;
             padding: 0;
+            border-spacing: 0;
             -webkit-text-size-adjust: 100%;
             -ms-text-size-adjust: 100%;
         }
@@ -27,6 +28,8 @@
             mso-table-lspace: 0pt;
             mso-table-rspace: 0pt;
             padding: 0;
+            border-spacing: 0;
+            border: 0;
         }
 
         img {
@@ -41,6 +44,10 @@
         .wrapper {
             max-width: 100%;
             table-layout: fixed;
+            width: 600px;
+            max-width: 100%;
+            margin: 0 auto;
+            padding-bottom: 40px;
             background-color: aliceblue;
         }
 
@@ -74,6 +81,24 @@
             background-size: cover;
             color: #ffffff;
         }
+
+        .hero-column .hero-two-column {
+            width: 100%;
+            max-width: 296px;
+            display: inline-block;
+            vertical-align: middle;
+            font-size: 0;
+            padding: 0;
+        }
+
+        .hero-column .hero-content {
+            font-size: 16px;
+         }
+
+         .hero-padding {
+            padding: 0 0 10px 20px;
+         }
+      
 
 
           @media only screen and (max-width: 600px) {
@@ -158,72 +183,107 @@
         </tr>
     
     <!-- Hero Section -->
-     <tr>
-        <td>
-            <table width="100%" role="presentation">
+    <tr>
+        <td class="hero-container">
+     <table role="presentation"  width="100%">
 
-                <tr>
-                    <td class="hero-container">
-                        <table class="hero-content">
+        <tr>
+         <td align="center" class="hero-column">
+
+                <table class="hero-two-column">
                             <tr>
-                                <td class="hero-padding">
-                                    <table class="hero-content">
-                                        <tr>
-                                            <td>
-                                                <p>you left something behind</p>
-                                                <h1>Your cart is waiting</h1>
-                                                <p>look like you didn’t get a chance to complete your order,your favorite items are here and ready where are!</p>
-                                            </td>
-                                        </tr>
+                                <td>
+                                    <table class="hero-padding"
+                                    >
 
                                         <tr>
-                                            <td>
-                                            <table border="0" cellpadding="0" cellspacing="0" role="presentation"
-                                                style="border-collapse:separate;line-height:100%;">
+                                            <td style="padding: 12px 30px;">
+                                                <table class="hero-content">
+                                                    <tr>
+                                                        <td>
+                                                            <p style="margin: 10px;">
+                                                            You Left Something Cart</p>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>
+                                                            <h1 style="margin: 8px;">
+                                                            Your Cart is Waiting
+                                                            </h1>
+                                                            <p>
+                                                            look like you didn’t get a chance to complete your order,your favorite items are here and ready where are!
+                                                            </p>
+                                                        </td>
+                                                    </tr>
                                                 <tr>
                                                     <td>
-                                                        <div>
-                                                            <!--[if mso]> <v:roundrect xmlns_v="urn:schemas-microsoft-com:vml" xmlns_w="urn:schemas-microsoft-com:office:word" href="https://www.activecampaign.com" style="height:40px;v-text-anchor:middle;width:130px;" arcsize="5%" strokecolor="#19cca3" fillcolor="#19cca3;width: 130;"> <w:anchorlock/> <center style="color:#ffffff;font-family:Helvetica, sans-serif;font-size:18px; font-weight: 600;">Click here!</center> </v:roundrect> <![endif]-->
-                                                            <a href="https://www.activecampaign.com"
-                                                                style="display: inline-block; mso-hide:all; background-color: #19cca3; color: #FFFFFF; border:1px solid #19cca3; border-radius: 6px; line-height: 220%; width: 200px; font-family: Helvetica, sans-serif; font-size:18px; font-weight:600; text-align: center; text-decoration: none; -webkit-text-size-adjust:none; "
-                                                                target="_blank">Click here!</a> </a> </div>
-                                                    </td>
+                                                <table border="0" cellpadding="0" cellspacing="0" role="presentation"
+                                                    style="border-collapse:separate;line-height:100%;">
+                                                    <tr>
+                                                        <td>
+                                                            <div>
+                                                                <!--[if mso]> <v:roundrect xmlns_v="urn:schemas-microsoft-com:vml" xmlns_w="urn:schemas-microsoft-com:office:word" href="https://www.activecampaign.com" style="height:40px;v-text-anchor:middle;width:130px;" arcsize="5%" strokecolor="#0088FF" fillcolor="#0088FF;width: 130;"> <w:anchorlock/> <center style="color:#ffffff;font-family:Helvetica, sans-serif;font-size:18px; font-weight: 600;">Click here!</center> </v:roundrect> <![endif]-->
+                                                                <a href="https://www.activecampaign.com"
+                                                                 style="display: inline-block; mso-hide:all; background-color: #0088FF; color: #FFFFFF; border:1px solid #0088FF; border-radius: 6px; line-height: 220%; width: 200px; font-family: Helvetica, sans-serif; font-size:16px; font-weight:500; text-align: center; text-decoration: none; -webkit-text-size-adjust:none; "
+                                                                 target="_blank">
+                                                                Complete Your Order
+                                                                </a></div>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                 </td>
                                                 </tr>
-                                            </table>
+                                                </table>
                                             </td>
                                         </tr>
                                     </table>
                                 </td>
                             </tr>
-                        </table>
+                </table>
 
-                    <table class="hero-content">
+                <table class="hero-two-column">
                         <tr>
-                            <td class="hero-padding">
-                                <table class="hero-content">
-                                <tr>
-                                    <td>
-                                        <amp-img 
-                                        alt="A view of the sea"
-                                            src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793501568/headphone_l0njkk.png"
-                                            width="218"
-                                            height="218"
-                                            layout="responsive"
-                                            style="
-                                             display: block;
-                                            ">
-                                        </amp-img>
-                                    </td>
-                                </tr>
+                            <td>
+                                <table class="hero-padding">
+                    
+                                    <tr>
+                                        <td>
+                                            <table class="hero-content">
+                                                <tr>
+                                                    <td align="center" 
+                                                    style="padding: 20px 40px;"
+                                                    >
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793501568/headphone_l0njkk.png"
+                                                         alt="Headphone"
+                                                         style="width: 218px; height: auto;"
+                                                         >
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
                                 </table>
                             </td>
                         </tr>
-                    </table>
+               </table>
+
+         </td>
+        </tr>
+         </table>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <table width="100%" role="presentation">
+                <tr>
+                    <td class="cart-container">
+                        
                     </td>
                 </tr>
             </table>
         </td>
-     </tr>
+    </tr>
     
     </table>
    </center>
