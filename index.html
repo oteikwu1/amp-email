@@ -57,6 +57,7 @@
             margin: 0 auto;
             color: #3a3a3a;
             background-color: #f2f2f2;
+            box-shadow: inset 0px 0px 10px #808080;
             font-family: sans-serif, 'poppins';
             border-spacing: 0;
         }
@@ -117,6 +118,35 @@
             font-size: 16px;
         }
 
+        .three-column {
+            font-size: 0;
+            text-align: center;
+        }
+
+        .three-column .column {
+            width: 100%;
+            max-width: 200px;
+            display: inline-block;
+            vertical-align: middle;
+            font-size: 16px;
+        }
+
+        .increment-btn {
+            border-left: 2px solid #808080;
+            border-top: 2px solid #808080;
+            border-bottom: 2px solid #808080;
+            border-right: none;
+            background-color: transparent;
+        }
+
+        .decrement-btn {
+            border-right: 2px solid #808080;
+            border-top: 2px solid #808080;
+            border-bottom: 2px solid #808080; 
+            border-left: none;
+            background-color: transparent;
+        }
+
           @media only screen and (max-width: 600px) {
         .nav-container .nav-item{
             /* display: block !important; */
@@ -146,7 +176,7 @@
 
 <body style="word-spacing:normal;">
    <center class="wrapper">
-    <table class="email-container">
+    <table class="email-container" role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #f2f2f2;">
     
         <!-- Navigation -->
         <tr>
@@ -354,14 +384,371 @@
     </tr>
 
     <tr>
-        <td>
+        <td style="background-color: #ffffff; padding-top: 30px;">
             <table width="100%" role="presentation">
 
                 <tr>
-                    <td>
-                        
+                    <td class="three-column">
+
+                        <table class="column">
+                            <tr>
+                                <td>
+
+                                    <table class="padding">
+                                        <tr>
+                                            <td align="center" style="padding-left: 40px;">
+                                                <table class="content">
+                                                    <tr>
+                                                        <td align="center">
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1789625888/Product-Image2_lmhe7f.png"
+                                                         alt="Product Image"
+                                                         style="width: 142px; height: auto;"
+                                                         >
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+
+                    <table class="column">
+                        <tr>
+                            <td>
+                    
+                                <table class="padding">
+                                    <tr>
+                                        <td >
+                                            <table class="content">
+                                                <tr>
+                                                    <td>
+                                                      <p style="font-size: 22px; margin: 4px 0;
+                                                      text-align: left; font-weight: 600;
+                                                      ">
+                                                        Smart Watch</p>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Fitness Tracker Brown</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <p style="margin: 4px;
+                                                         text-align: left; font-weight: bold;">
+                                                            $125.99</p>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="left" style="padding: 10px 0; font-size: 0;">
+                                                        <button class="increment-btn"
+                                                        style=" padding: 4px 8px; font-size: 20px;
+                                                     text-align: center; border-radius: 6px 0 0 6px;
+                                                    ">
+                                                            -
+                                                        </button>
+                                                        <button 
+                                                        style="border: 2px solid #808080;
+                                                     padding: 4px 8px;
+                                                     text-decoration: none; font-size: 20px;
+                                                     text-align: center; background-color: transparent;
+                                                    ">
+                                                           1
+                                                    </button>
+                                                    <button  class="decrement-btn"
+                                                    style="padding: 4px 8px; font-size: 20px;
+                                                     text-align: center; border-radius: 0 6px 6px 0;
+                                                    ">+
+                                                    </button>
+                                                     
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                <table class="column">
+                    <tr>
+                        <td>
+                
+                            <table class="padding">
+                                <tr>
+                                    <td align="right" style="padding: 0 20px;">
+                                        <table class="content">
+                                            <tr>
+                                                <td align="right" style=" font-size: 0;
+                                                padding: 0 0 0 100px;
+                                                ">
+                                                    <button style="background-color: transparent;
+                                                        border: none;
+                                                        ">
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793597059/cancel_vzo5sm.png" alt="Close Icon"
+                                                        style="width: 20px; height: auto;"
+                                                        >
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="right">
+                                                    <p style="font-weight: bold;">
+                                                        $125.99</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
                     </td>
                 </tr>
+
+            <tr>
+                <td class="three-column" style="padding: 40px 0;">
+            
+                    <table class="column">
+                        <tr>
+                            <td>
+            
+                                <table class="padding">
+                                    <tr>
+                                        <td align="center" style="padding-left: 35px;">
+                                            <table class="content">
+                                                <tr>
+                                                    <td align="center">
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1797726030/Product_Image_zbryih.png"
+                                                            alt="Product Image" style="width: 142px; height: auto;">
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+            
+                    <table class="column">
+                        <tr>
+                            <td>
+            
+                                <table class="padding">
+                                    <tr>
+                                        <td>
+                                            <table class="content">
+                                                <tr>
+                                                    <td>
+                                                        <p style="font-size: 20px; margin: 4px 0;
+                                                         text-align: left; font-weight: 600;
+                                                                  ">
+                                                            Wireless Headphone
+                                                        </p>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <p style="margin: 4px; text-align: left;">
+                                                            Noise Cancel Black</p>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td>
+                                                        <p style="margin: 4px;
+                                                         text-align: left; 
+                                                         -weight: bold;">
+                                                            $210.10</p>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="left" style="padding: 10px 0; font-size: 0;">
+                                                        <button class="increment-btn" style=" padding: 4px 8px; font-size: 20px;
+                                                         text-align: center; border-radius: 6px 0 0 6px;
+                                                        ">
+                                                            -
+                                                        </button>
+                                                        <button style="border: 2px solid #808080; padding: 4px 8px;
+                                                         text-decoration: none; font-size: 20px;
+                                                            text-align: center; background-color: transparent;
+                                                                ">
+                                                            1
+                                                        </button>
+                                                        <button class="decrement-btn" style="padding: 4px 8px; font-size: 20px;
+                                                         text-align: center; border-radius: 0 6px 6px 0;">
+                                                         +
+                                                        </button>
+            
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+            
+                    <table class="column">
+                        <tr>
+                            <td>
+            
+                                <table class="padding">
+                                    <tr>
+                                        <td align="right" style="padding: 0 20px;">
+                                            <table class="content">
+                                                <tr>
+                                                    <td align="right" style=" font-size: 0;
+                                                            padding: 0 0 0 100px;
+                                                            ">
+                                                        <button style="background-color: transparent; border: none;
+                                                         ">
+                                                            <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793597059/cancel_vzo5sm.png"
+                                                                alt="Close Icon" style="width: 20px; height: auto;">
+                                                        </button>
+                                                    </td>
+                                                </tr>
+                                                <tr>
+                                                    <td align="right">
+                                                        <p style="font-weight: bold;">
+                                                            $210.10</p>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+            
+                </td>
+            </tr>
+
+        <tr>
+            <td class="three-column" >
+        
+                <table class="column">
+                    <tr>
+                        <td>
+        
+                            <table class="padding">
+                                <tr>
+                                    <td align="center" style="padding-left: 35px;">
+                                        <table class="content">
+                                            <tr>
+                                                <td align="center">
+                                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1797726540/eardpod_wcd6lw.png"
+                                                        alt="Product Image" style="width: 142px; height: auto;">
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+        
+                <table class="column">
+                    <tr>
+                        <td>
+        
+                            <table class="padding">
+                                <tr>
+                                    <td>
+                                        <table class="content">
+                                            <tr>
+                                                <td>
+                                                    <p style="font-size: 20px; margin: 4px 0;
+                                                    text-align: left; font-weight: 600;
+                                                     ">
+                                                        Wireless Headphone
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <p style="margin: 4px; text-align: left;">
+                                                        Noise Cancel Black</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <p style="margin: 4px;
+                                                                 text-align: left; 
+                                                                 -weight: bold;">
+                                                        $210.10</p>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="left" style="padding: 10px 0; font-size: 0;">
+                                                    <button class="increment-btn" style=" padding: 4px 8px; font-size: 20px;
+                                                                 text-align: center; border-radius: 6px 0 0 6px;
+                                                                ">
+                                                        -
+                                                    </button>
+                                                    <button style="border: 2px solid #808080; padding: 4px 8px;
+                                                                 text-decoration: none; font-size: 20px;
+                                                                    text-align: center; background-color: transparent;
+                                                                        ">
+                                                        1
+                                                    </button>
+                                                    <button class="decrement-btn" style="padding: 4px 8px; font-size: 20px;
+                                                                 text-align: center; border-radius: 0 6px 6px 0;">
+                                                        +
+                                                    </button>
+        
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+        
+                <table class="column">
+                    <tr>
+                        <td>
+        
+                            <table class="padding">
+                                <tr>
+                                    <td align="right" style="padding: 0 20px;">
+                                        <table class="content">
+                                            <tr>
+                                                <td align="right" style=" font-size: 0;
+                                                                    padding: 0 0 0 100px;
+                                                                    ">
+                                                    <button style="background-color: transparent; border: none;
+                                                                 ">
+                                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1793597059/cancel_vzo5sm.png"
+                                                            alt="Close Icon" style="width: 20px; height: auto;">
+                                                    </button>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td align="right">
+                                                    <p style="font-weight: bold;">
+                                                        $210.10</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+        
+            </td>
+        </tr>
             </table>
         </td>
     </tr>
